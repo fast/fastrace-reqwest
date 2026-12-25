@@ -8,7 +8,7 @@ async fn main() {
 
     let app = axum::Router::new()
         .route("/ping", axum::routing::get(ping))
-        // Add a the FastraceLayer to routes.
+        // Add the FastraceLayer to routes.
         // The layer extracts trace context from incoming requests.
         .layer(fastrace_axum::FastraceLayer);
 
